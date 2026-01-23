@@ -1,0 +1,31 @@
+=== GreenDB EHS 檢查工具使用說明 ===
+
+【執行方式】
+方法1：雙擊執行 "執行greendb檢查.bat"（在桌面）
+方法2：在 PowerShell 中執行：
+   cd "C:\Users\qooqe\Desktop\APS郵件工具資料夾"
+   python greendb_ehs_checker.py
+
+【使用前準備】
+1. 編輯 greendb_ehs_checker.py 檔案
+2. 填入第 26 行的 username（登入帳號）
+3. 填入第 27 行的 password（登入密碼）
+
+【功能說明】
+- 自動讀取需求 Excel 檔案
+- 找出 W, X, Y, Z, AA, AB, AD, AJ, AK, AL 欄位有數字的料號
+- 自動登入 greendb 網站
+- 查詢每個料號的 EHS 狀態
+- 僅處理「NG Intial Uploaded」狀態的料號
+- 自動擷取供應商聯絡窗口資訊
+- 生成結果 Excel：greendb_ehs_result.xlsx
+
+【輸出檔案】
+- 檔案名稱：greendb_ehs_result.xlsx
+- 欄位：料號、供應商、聯絡人1、聯絡人2
+
+【注意事項】
+- 需要安裝：selenium, pandas, openpyxl
+- 會自動下載匹配的 ChromeDriver 或 EdgeDriver
+- 執行時間取決於料號數量
+

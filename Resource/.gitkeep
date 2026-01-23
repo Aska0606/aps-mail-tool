@@ -1,0 +1,2 @@
+# 此檔案用於確保 Resource 資料夾被 Git 追蹤
+# Resource 資料夾中的認證檔案（*.json）已被 .gitignore 排除

@@ -29,9 +29,13 @@ env/
 *.toc
 *.pyz
 *.html
-*.txt
 warn-*.txt
 xref-*.html
+
+# 排除大部分 .txt，但允許重要的
+*.txt
+!requirements.txt
+!使用說明.txt
 
 # 敏感檔案（認證資訊）
 Resource/credentials.json
@@ -61,7 +65,7 @@ greendb_ehs_database.json
 Thumbs.db
 desktop.ini
 
-# 打包相關
+# 打包相關（排除大部分，但允許重要的）
 build_exe*.bat
 build_exe*.py
 CMD打包*.bat
@@ -72,12 +76,29 @@ CMD打包*.bat
 创建Resource文件夹.bat
 安装依赖.bat
 安装缺失模块.bat
-
-# 允許 Git 設置相關的批次檔
 !setup_git.bat
 !push_to_github.bat
 
+# 允許重要的 Python 檔案
+!convert_database_to_excel.py
+!create_version_info.py
+!檢查路徑.py
+!驗證Resource路徑.py
+
+# 允許重要的圖片檔案
+!gemtek_banner.png.png
+!Resource/*.png
+!Resource/*.jpg
+!Resource/*.jpeg
+!Resource/*.gif
+
 # 允許重要的說明文件
 !README.md
+!README_打包說明.md
 !GitHub設置指南.md
+!GitHub權限控管指南.md
 !使用說明.txt
+!聊天室通知功能使用說明.md
+!打包說明.md
+!錯誤分析報告.md
+!防毒軟體誤報解決方案.md
