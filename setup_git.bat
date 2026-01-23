@@ -45,7 +45,8 @@ echo.
 echo 接下來請執行以下步驟：
 echo.
 echo 1. 在 GitHub 上創建新倉庫（建議設為 Private）
-echo 2. 執行 push_to_github.bat 或手動執行：
+echo 2. 執行 push_to_github.bat 或手動執行以下命令：
+echo.
 echo    git remote add origin https://github.com/你的用戶名/倉庫名稱.git
 echo    git branch -M main
 echo    git push -u origin main
