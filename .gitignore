@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虛擬環境
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 編譯產物
+*.spec
+*.exe
+*.pkg
+*.toc
+*.pyz
+*.html
+*.txt
+warn-*.txt
+xref-*.html
+
+# 敏感檔案（認證資訊）
+Resource/credentials.json
+Resource/service_account.json
+Resource/token.json
+Resource/*.json
+!Resource/.gitkeep
+ehs-d-*.json
+
+# 日誌檔案
+*.log
+greendb_ehs_log_*.txt
+
+# 資料庫檔案
+*.db
+*.sqlite
+*.sqlite3
+greendb_ehs_database.json
+
+# 臨時檔案
+*.tmp
+*.bak
+*_backup.py
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 打包相關
+build_exe*.bat
+build_exe*.py
+CMD打包*.bat
+快速打包*.bat
+打包*.bat
+測試打包.bat
+檢查文件大小.bat
+创建Resource文件夹.bat
+安装依赖.bat
+安装缺失模块.bat
+
+# 允許 Git 設置相關的批次檔
+!setup_git.bat
+!push_to_github.bat
+
+# 允許重要的說明文件
+!README.md
+!GitHub設置指南.md
+!使用說明.txt
